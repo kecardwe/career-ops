@@ -4,6 +4,9 @@ Add URLs here for batch evaluation. Run `/career-ops pipeline` to process.
 
 ## Pendientes
 
+- [ ] https://job-boards.greenhouse.io/flexport/jobs/7311883 | Flexport | Staff Applied AI Engineer, Autonomous Supply Chains (Amsterdam)
+- [ ] https://job-boards.greenhouse.io/flexport/jobs/8393237 | Flexport | Software Engineer II: Autonomous Supply Chains (Amsterdam)
+- [ ] https://job-boards.greenhouse.io/flexport/jobs/8433187 | Flexport | Data Analyst I (Shanghai)
 - [ ] https://job-boards.greenhouse.io/doordashusa/jobs/8080784 | DoorDash | Partner Operations Analyst, Food Access
 - [ ] https://jobs.ashbyhq.com/amplify/69bfa32e-bfb2-4664-b072-80e9770fbc27 | Amplify | Inventory and Financial Analyst
 - [ ] https://jobs.ashbyhq.com/serverobotics/1e52efd9-1515-4468-9999-6428c1128e46 | Serve Robotics | Data Analyst, Supply Chain
