@@ -4,6 +4,13 @@ Add URLs here for batch evaluation. Run `/career-ops pipeline` to process.
 
 ## Pendientes
 
+- [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=8633071002 | Databricks | P2P Data & Automation Lead
+- [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=8967979002 | Databricks | Specialist Solutions Architect - Data Engineering (Digital Native Business)
+- [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=8829047002 | Databricks | Sr. Automation Engineer - IT Asset Management
+- [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=6322654002 | Databricks | Sr. Product Manager, Data Engineering
+- [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=8893767002 | Databricks | Sr. Solutions Architect - Public Sector (Manufacturing / Supply Chain)
+- [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=8716192002 | Databricks | Staff Developer Advocate, AI and Machine Learning
+- [ ] https://databricks.com/company/careers/open-positions/job?gh_jid=8923831002 | Databricks | Staff Machine Learning Engineer, CustomerLake (ML/LLM)
 - [ ] https://job-boards.greenhouse.io/flexport/jobs/7311883 | Flexport | Staff Applied AI Engineer, Autonomous Supply Chains (Amsterdam)
 - [ ] https://job-boards.greenhouse.io/flexport/jobs/8393237 | Flexport | Software Engineer II: Autonomous Supply Chains (Amsterdam)
 - [ ] https://job-boards.greenhouse.io/flexport/jobs/8433187 | Flexport | Data Analyst I (Shanghai)
